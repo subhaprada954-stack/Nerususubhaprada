@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191923" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d0d12" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="640" rx="36" fill="#0b0b0f"/>
+  <rect width="640" height="640" rx="36" fill="url(#bgGlow)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <path d="M80 0V640M160 0V640M240 0V640M320 0V640M400 0V640M480 0V640M560 0V640"/>
+    <path d="M0 80H640M0 160H640M0 240H640M0 320H640M0 400H640M0 480H640M0 560H640"/>
+  </g>
+
+  <!-- Orbital Rings -->
+  <circle cx="320" cy="310" r="210" stroke="url(#ringGrad)" stroke-width="1.2" stroke-dasharray="6 10" opacity="0.55"/>
+  <circle cx="320" cy="310" r="158" stroke="rgba(167,139,250,0.28)" stroke-width="1.5"/>
+  <circle cx="320" cy="310" r="108" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
+
+  <!-- Orbital Nodes -->
+  <circle cx="530" cy="310" r="6" fill="#38bdf8"/>
+  <circle cx="110" cy="310" r="5" fill="#a78bfa"/>
+  <circle cx="320" cy="100" r="5" fill="#c4b5fd"/>
+  <circle cx="432" cy="198" r="4" fill="#60a5fa"/>
+
+  <!-- Neural Connection Lines -->
+  <g stroke="rgba(167,139,250,0.25)" stroke-width="1.2">
+    <line x1="320" y1="310" x2="180" y2="175"/>
+    <line x1="320" y1="310" x2="475" y2="195"/>
+    <line x1="320" y1="310" x2="165" y2="450"/>
+    <line x1="320" y1="310" x2="465" y2="445"/>
+  </g>
+
+  <!-- Center Core Emblem -->
+  <circle cx="320" cy="310" r="76" fill="url(#cardGrad)" stroke="url(#ringGrad)" stroke-width="2"/>
+  <text x="320" y="324" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" letter-spacing="3">NS</text>
+  <text x="320" y="350" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="11" letter-spacing="2.5">DATA &amp; AI</text>
+
+  <!-- Floating Glass Card 1: Top Left -->
+  <g transform="translate(52, 74)">
+    <rect width="196" height="84" rx="16" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="26" cy="28" r="5" fill="#38bdf8"/>
+    <text x="40" y="32" fill="#e4e4e7" font-family="monospace" font-size="12" font-weight="600">PYTHON • SQL</text>
+    <rect x="20" y="48" width="156" height="6" rx="3" fill="rgba(255,255,255,0.08)"/>
+    <rect x="20" y="48" width="128" height="6" rx="3" fill="url(#accentBar)"/>
+    <text x="20" y="70" fill="#a1a1aa" font-family="monospace" font-size="10">EDA &amp; Pipelines</text>
+  </g>
+
+  <!-- Floating Glass Card 2: Top Right -->
+  <g transform="translate(392, 92)">
+    <rect width="196" height="92" rx="16" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="20" y="28" fill="#a1a1aa" font-family="monospace" font-size="10" letter-spacing="1">POWER BI • DAX</text>
+    <g transform="translate(20, 42)">
+      <rect x="0" y="18" width="14" height="20" rx="3" fill="#7c3aed" opacity="0.7"/>
+      <rect x="22" y="8" width="14" height="30" rx="3" fill="#8b5cf6"/>
+      <rect x="44" y="14" width="14" height="24" rx="3" fill="#3b82f6" opacity="0.8"/>
+      <rect x="66" y="2" width="14" height="36" rx="3" fill="#38bdf8"/>
+      <rect x="88" y="10" width="14" height="28" rx="3" fill="#a78bfa"/>
+      <rect x="110" y="0" width="14" height="38" rx="3" fill="url(#accentBar)"/>
+    </g>
+  </g>
+
+  <!-- Floating Glass Card 3: Bottom Left -->
+  <g transform="translate(56, 468)">
+    <rect width="212" height="96" rx="16" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="20" y="28" fill="#c4b5fd" font-family="monospace" font-size="11" font-weight="600">AGENTIC &amp; GEN AI</text>
+    <path d="M20 68 C52 44, 82 76, 114 48 C142 24, 168 54, 190 36" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="190" cy="36" r="4.5" fill="#ffffff" stroke="#38bdf8" stroke-width="2"/>
+    <text x="20" y="84" fill="#71717a" font-family="monospace" font-size="10">Intelligent Workflows</text>
+  </g>
+
+  <!-- Floating Glass Card 4: Bottom Right -->
+  <g transform="translate(384, 474)">
+    <rect width="204" height="88" rx="16" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="28" cy="30" r="6" fill="#22c55e" opacity="0.25"/>
+    <circle cx="28" cy="30" r="3" fill="#4ade80"/>
+    <text x="42" y="34" fill="#fafafa" font-family="system-ui, sans-serif" font-size="13" font-weight="600">B.Tech CSE • 89.13</text>
+    <text x="20" y="58" fill="#a1a1aa" font-family="monospace" font-size="10">AWS • Google AI &amp; ML</text>
+    <text x="20" y="74" fill="#71717a" font-family="monospace" font-size="10">Smart India Hackathon</text>
+  </g>
+</svg>

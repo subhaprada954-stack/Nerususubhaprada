@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0d14"/>
+      <stop offset="100%" stop-color="#08080c"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <circle cx="200" cy="110" r="190" fill="#3b82f6" opacity="0.1"/>
+  <circle cx="620" cy="390" r="170" fill="#7c3aed" opacity="0.12"/>
+
+  <rect x="36" y="34" width="728" height="432" rx="18" fill="#101219" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="36" y="34" width="728" height="46" rx="18" fill="#161924"/>
+  <text x="64" y="61" fill="#e4e4e7" font-family="monospace" font-size="12" font-weight="600">EDA_PIPELINE.IPYNB • PANDAS &amp; NUMPY</text>
+  <rect x="615" y="47" width="128" height="20" rx="10" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.4)"/>
+  <text x="679" y="61" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="10">0 NULLS LEFT</text>
+
+  <!-- Pipeline Stage Pills -->
+  <g transform="translate(58, 102)">
+    <rect width="150" height="44" rx="10" fill="#171b26" stroke="rgba(167,139,250,0.35)"/>
+    <text x="75" y="27" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="11">1. Ingest &amp; Audit</text>
+  </g>
+  <path d="M214 124H238" stroke="#52525b" stroke-width="2"/>
+  <g transform="translate(244, 102)">
+    <rect width="156" height="44" rx="10" fill="#171b26" stroke="rgba(56,189,248,0.4)"/>
+    <text x="78" y="27" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="11">2. Deduplicate</text>
+  </g>
+  <path d="M406 124H430" stroke="#52525b" stroke-width="2"/>
+  <g transform="translate(436, 102)">
+    <rect width="146" height="44" rx="10" fill="#171b26" stroke="rgba(167,139,250,0.35)"/>
+    <text x="73" y="27" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="11">3. Outliers IQR</text>
+  </g>
+  <path d="M588 124H612" stroke="#52525b" stroke-width="2"/>
+  <g transform="translate(618, 102)">
+    <rect width="124" height="44" rx="10" fill="rgba(124,58,237,0.2)" stroke="#8b5cf6"/>
+    <text x="62" y="27" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11">4. Export EDA</text>
+  </g>
+
+  <!-- Histogram Panel -->
+  <rect x="58" y="170" width="332" height="270" rx="12" fill="#151821" stroke="rgba(255,255,255,0.08)"/>
+  <text x="78" y="198" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Feature Distribution (Matplotlib)</text>
+  <g transform="translate(82, 224)">
+    <rect x="0" y="128" width="28" height="60" rx="4" fill="#3b82f6" opacity="0.5"/>
+    <rect x="38" y="96" width="28" height="92" rx="4" fill="#3b82f6" opacity="0.7"/>
+    <rect x="76" y="48" width="28" height="140" rx="4" fill="url(#bar2)"/>
+    <rect x="114" y="16" width="28" height="172" rx="4" fill="#8b5cf6"/>
+    <rect x="152" y="34" width="28" height="154" rx="4" fill="#7c3aed"/>
+    <rect x="190" y="76" width="28" height="112" rx="4" fill="url(#bar2)"/>
+    <rect x="228" y="114" width="28" height="74" rx="4" fill="#3b82f6" opacity="0.65"/>
+    <rect x="266" y="144" width="22" height="44" rx="4" fill="#3b82f6" opacity="0.4"/>
+  </g>
+
+  <!-- Scatter & Correlation Matrix Panel -->
+  <rect x="410" y="170" width="332" height="270" rx="12" fill="#151821" stroke="rgba(255,255,255,0.08)"/>
+  <text x="430" y="198" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Cluster &amp; Correlation View</text>
+  <g opacity="0.9">
+    <circle cx="468" cy="364" r="5" fill="#38bdf8"/>
+    <circle cx="486" cy="348" r="6" fill="#38bdf8"/>
+    <circle cx="504" cy="330" r="4" fill="#8b5cf6"/>
+    <circle cx="524" cy="316" r="7" fill="#38bdf8"/>
+    <circle cx="546" cy="304" r="5" fill="#c4b5fd"/>
+    <circle cx="566" cy="284" r="6" fill="#8b5cf6"/>
+    <circle cx="592" cy="272" r="8" fill="#38bdf8"/>
+    <circle cx="614" cy="252" r="5" fill="#c4b5fd"/>
+    <circle cx="638" cy="242" r="7" fill="#8b5cf6"/>
+    <circle cx="668" cy="226" r="6" fill="#38bdf8"/>
+    <circle cx="696" cy="214" r="5" fill="#a78bfa"/>
+  </g>
+  <line x1="452" y1="378" x2="704" y2="212" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="430" y="420" fill="#a1a1aa" font-family="monospace" font-size="10">df.groupby('segment').agg({'score': 'mean'})</text>
+</svg>

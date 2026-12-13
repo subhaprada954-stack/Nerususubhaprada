@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0b17"/>
+      <stop offset="100%" stop-color="#08080c"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <circle cx="400" cy="250" r="220" fill="#7c3aed" opacity="0.12"/>
+
+  <rect x="36" y="34" width="728" height="432" rx="18" fill="#12101a" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="36" y="34" width="728" height="46" rx="18" fill="#181523"/>
+  <text x="64" y="61" fill="#e4e4e7" font-family="monospace" font-size="12" font-weight="600">AGENTIC AI • INSIGHT COPILOT</text>
+  <rect x="614" y="47" width="128" height="20" rx="10" fill="rgba(167,139,250,0.18)" stroke="rgba(167,139,250,0.45)"/>
+  <text x="678" y="61" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="10">GEN AI WORKFLOW</text>
+
+  <!-- Agentic Graph Left -->
+  <rect x="58" y="102" width="290" height="338" rx="14" fill="#161421" stroke="rgba(255,255,255,0.08)"/>
+  <text x="78" y="132" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Reasoning Graph</text>
+
+  <g stroke="rgba(167,139,250,0.4)" stroke-width="1.6">
+    <line x1="203" y1="184" x2="132" y2="262"/>
+    <line x1="203" y1="184" x2="274" y2="262"/>
+    <line x1="132" y1="262" x2="203" y2="352"/>
+    <line x1="274" y1="262" x2="203" y2="352"/>
+  </g>
+
+  <rect x="133" y="156" width="140" height="36" rx="10" fill="#1f1c2e" stroke="#8b5cf6"/>
+  <text x="203" y="179" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11">User Query</text>
+
+  <rect x="74" y="246" width="116" height="36" rx="10" fill="#1b2234" stroke="#38bdf8"/>
+  <text x="132" y="269" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="11">SQL Tool</text>
+
+  <rect x="216" y="246" width="116" height="36" rx="10" fill="#1b2234" stroke="#38bdf8"/>
+  <text x="274" y="269" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="11">Pandas EDA</text>
+
+  <rect x="123" y="336" width="160" height="40" rx="12" fill="url(#aiGrad)"/>
+  <text x="203" y="361" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="700">Executive Brief</text>
+
+  <!-- Chat / Output Stream Right -->
+  <rect x="370" y="102" width="372" height="338" rx="14" fill="#161421" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="392" y="124" width="328" height="54" rx="10" fill="#1f1d2c" stroke="rgba(255,255,255,0.08)"/>
+  <text x="410" y="146" fill="#a78bfa" font-family="monospace" font-size="10">PROMPT</text>
+  <text x="410" y="164" fill="#fafafa" font-family="system-ui, sans-serif" font-size="12">"Summarize Q4 churn drivers &amp; SQL anomaly flags"</text>
+
+  <rect x="392" y="196" width="328" height="162" rx="10" fill="#12111b" stroke="rgba(56,189,248,0.28)"/>
+  <text x="410" y="220" fill="#38bdf8" font-family="monospace" font-size="10">VERIFIED INSIGHT OUTPUT</text>
+  <rect x="410" y="236" width="276" height="8" rx="4" fill="rgba(255,255,255,0.16)"/>
+  <rect x="410" y="256" width="234" height="8" rx="4" fill="rgba(255,255,255,0.12)"/>
+  <rect x="410" y="276" width="260" height="8" rx="4" fill="rgba(255,255,255,0.12)"/>
+  <rect x="410" y="308" width="112" height="24" rx="6" fill="rgba(124,58,237,0.24)" stroke="rgba(167,139,250,0.4)"/>
+  <text x="466" y="324" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="10">98.2% Grounded</text>
+  <rect x="534" y="308" width="118" height="24" rx="6" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.35)"/>
+  <text x="593" y="324" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="10">SQL Verified</text>
+
+  <rect x="392" y="376" width="328" height="42" rx="10" fill="#1d1a2b" stroke="rgba(255,255,255,0.08)"/>
+  <text x="410" y="401" fill="#71717a" font-family="system-ui, sans-serif" font-size="12">Ask a follow-up analytical question...</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d0d14"/>
+      <stop offset="100%" stop-color="#09090d"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="640" cy="90" r="180" fill="#3b82f6" opacity="0.1"/>
+  <circle cx="170" cy="400" r="180" fill="#7c3aed" opacity="0.12"/>
+
+  <!-- Dashboard Shell -->
+  <rect x="36" y="34" width="728" height="432" rx="18" fill="#111118" stroke="rgba(255,255,255,0.1)"/>
+  <!-- Header Bar -->
+  <rect x="36" y="34" width="728" height="46" rx="18" fill="#171722"/>
+  <circle cx="64" cy="57" r="5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="82" cy="57" r="5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="100" cy="57" r="5" fill="#22c55e" opacity="0.8"/>
+  <text x="128" y="61" fill="#e4e4e7" font-family="monospace" font-size="12" font-weight="600">POWER BI • EXECUTIVE REVENUE &amp; RETENTION</text>
+  <rect x="640" y="47" width="100" height="20" rx="10" fill="rgba(124,58,237,0.22)" stroke="rgba(167,139,250,0.4)"/>
+  <text x="690" y="61" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="10">DAX + SQL</text>
+
+  <!-- KPI Row -->
+  <g transform="translate(56, 98)">
+    <rect width="212" height="84" rx="12" fill="#181822" stroke="rgba(255,255,255,0.08)"/>
+    <text x="18" y="28" fill="#a1a1aa" font-family="monospace" font-size="10">NET REVENUE</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">$2.48M</text>
+    <text x="148" y="56" fill="#4ade80" font-family="monospace" font-size="11">+18.4%</text>
+  </g>
+  <g transform="translate(294, 98)">
+    <rect width="212" height="84" rx="12" fill="#181822" stroke="rgba(255,255,255,0.08)"/>
+    <text x="18" y="28" fill="#a1a1aa" font-family="monospace" font-size="10">RETENTION COHORT</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">92.6%</text>
+    <text x="148" y="56" fill="#38bdf8" font-family="monospace" font-size="11">+4.1%</text>
+  </g>
+  <g transform="translate(532, 98)">
+    <rect width="212" height="84" rx="12" fill="#181822" stroke="rgba(255,255,255,0.08)"/>
+    <text x="18" y="28" fill="#a1a1aa" font-family="monospace" font-size="10">ACTIVE SEGMENTS</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">14,820</text>
+    <text x="148" y="56" fill="#c4b5fd" font-family="monospace" font-size="11">Q4 KPI</text>
+  </g>
+
+  <!-- Main Spline Chart -->
+  <rect x="56" y="202" width="440" height="240" rx="12" fill="#16161f" stroke="rgba(255,255,255,0.08)"/>
+  <text x="76" y="230" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Monthly Growth &amp; Forecast</text>
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <line x1="76" y1="270" x2="476" y2="270"/>
+    <line x1="76" y1="320" x2="476" y2="320"/>
+    <line x1="76" y1="370" x2="476" y2="370"/>
+    <line x1="76" y1="415" x2="476" y2="415"/>
+  </g>
+  <path d="M76 390 C130 370, 165 340, 215 352 C265 364, 305 292, 355 298 C405 304, 435 254, 476 246 L476 415 L76 415 Z" fill="url(#area)"/>
+  <path d="M76 390 C130 370, 165 340, 215 352 C265 364, 305 292, 355 298 C405 304, 435 254, 476 246" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="355" cy="298" r="5" fill="#ffffff" stroke="#8b5cf6" stroke-width="2.5"/>
+  <circle cx="476" cy="246" r="5" fill="#ffffff" stroke="#38bdf8" stroke-width="2.5"/>
+
+  <!-- Side Breakdown Panel -->
+  <rect x="514" y="202" width="230" height="240" rx="12" fill="#16161f" stroke="rgba(255,255,255,0.08)"/>
+  <text x="534" y="230" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Channel Mix</text>
+  <circle cx="629" cy="312" r="52" stroke="rgba(255,255,255,0.08)" stroke-width="14"/>
+  <circle cx="629" cy="312" r="52" stroke="#7c3aed" stroke-width="14" stroke-dasharray="190 327" stroke-linecap="round" transform="rotate(-90 629 312)"/>
+  <circle cx="629" cy="312" r="52" stroke="#38bdf8" stroke-width="14" stroke-dasharray="95 327" stroke-dashoffset="-198" stroke-linecap="round" transform="rotate(-90 629 312)"/>
+  <text x="629" y="317" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="16" font-weight="700">84%</text>
+  <text x="534" y="405" fill="#a1a1aa" font-family="monospace" font-size="10">SELECT region, SUM(rev)...</text>
+  <text x="534" y="422" fill="#60a5fa" font-family="monospace" font-size="10">GROUP BY cohort_month</text>
+</svg>
