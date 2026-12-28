@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f8e9"/>
+      <stop offset="100%" stop-color="#dcedc8"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e472b"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="leafy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cddc39"/>
+      <stop offset="100%" stop-color="#8d6e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  
+      <path d="M200 325 C175 295 100 285 75 225 C65 198 105 182 115 178 C82 150 92 100 135 112 C148 116 155 128 165 125 C165 75 190 50 200 45 C210 50 235 75 235 125 C245 128 252 116 265 112 C308 100 318 150 285 178 C295 182 335 198 325 225 C300 285 225 295 200 325 Z" fill="url(#leafg)" stroke="#1b5e20" stroke-width="5"/>
+      
+  <path d="M200 325 L200 85" stroke="#c8e6c9" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M200 250 L118 212 M200 250 L282 212 M200 190 L132 135 M200 190 L268 135" stroke="#c8e6c9" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+      <!-- Concentric target-ring brown spots -->
+      <g transform="translate(152,195)">
+        <circle r="28" fill="#6d2a1b" stroke="#4a160c" stroke-width="3"/>
+        <circle r="20" fill="#a15730"/><circle r="13" fill="#5d2312"/><circle r="6" fill="#d7a880"/>
+      </g>
+      <g transform="translate(242,175)">
+        <circle r="24" fill="#6d2a1b" stroke="#4a160c" stroke-width="3"/>
+        <circle r="17" fill="#a15730"/><circle r="10" fill="#5d2312"/><circle r="4" fill="#d7a880"/>
+      </g>
+      <g transform="translate(205,116)">
+        <circle r="19" fill="#6d2a1b" stroke="#4a160c" stroke-width="2.5"/>
+        <circle r="12" fill="#a15730"/><circle r="6" fill="#5d2312"/>
+      </g>
+      <g transform="translate(232,248)">
+        <circle r="22" fill="#6d2a1b" stroke="#4a160c" stroke-width="2.5"/>
+        <circle r="15" fill="#a15730"/><circle r="8" fill="#5d2312"/>
+      </g>
+      <g transform="translate(162,258)">
+        <circle r="15" fill="#6d2a1b"/><circle r="8" fill="#a15730"/>
+      </g>
+    
+</svg>

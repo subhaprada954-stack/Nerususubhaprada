@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbe9e7"/>
+      <stop offset="100%" stop-color="#d7ccc8"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e472b"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="leafy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cddc39"/>
+      <stop offset="100%" stop-color="#8d6e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  
+      <rect x="0" y="135" width="400" height="265" fill="url(#soil)"/>
+      <path d="M200 140 L200 58" stroke="#8d6e63" stroke-width="14" stroke-linecap="round"/>
+      <!-- Drooping dead brown leaves -->
+      <ellipse cx="155" cy="92" rx="34" ry="16" transform="rotate(-35 155 92)" fill="#a1887f" stroke="#5d4037" stroke-width="3"/>
+      <ellipse cx="245" cy="92" rx="34" ry="16" transform="rotate(35 245 92)" fill="#8d6e63" stroke="#4e342e" stroke-width="3"/>
+      <!-- Blackened rotting shredded root -->
+      <path d="M200 135 C195 205 212 265 196 352" stroke="#1e130c" stroke-width="24" stroke-linecap="round" fill="none"/>
+      <path d="M192 170 L176 238 M210 175 L226 244 M190 225 L168 292 M212 232 L236 298" stroke="#4e342e" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M196 195 Q138 220 98 258 M204 205 Q268 228 308 268" stroke="#2c1d13" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <!-- Charcoal fungal speckles -->
+      <circle cx="195" cy="210" r="4" fill="#6d4c41"/>
+      <circle cx="206" cy="252" r="5" fill="#5d4037"/>
+      <circle cx="194" cy="296" r="4" fill="#6d4c41"/>
+      <circle cx="182" cy="186" r="4" fill="#795548"/>
+    
+</svg>

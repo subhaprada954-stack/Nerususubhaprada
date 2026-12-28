@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3e0"/>
+      <stop offset="100%" stop-color="#ffe0b2"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e472b"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="leafy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cddc39"/>
+      <stop offset="100%" stop-color="#8d6e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  
+      <!-- Green cotton boll cut open -->
+      <path d="M200 88 C265 92 315 152 312 225 C308 286 258 326 200 326 C142 326 92 286 88 225 C85 152 135 92 200 88 Z" fill="#4e7a34" stroke="#264215" stroke-width="6"/>
+      <path d="M200 112 C248 118 284 166 282 224 C279 270 242 298 200 298 C158 298 121 270 118 224 C116 166 152 118 200 112 Z" fill="#f9f5eb"/>
+      <!-- Stained damaged lint & dark seeds -->
+      <ellipse cx="168" cy="196" rx="28" ry="20" fill="#d7c3a3"/>
+      <ellipse cx="232" cy="238" rx="30" ry="22" fill="#c9ad84"/>
+      <ellipse cx="164" cy="242" rx="13" ry="9" fill="#4e342e"/>
+      <ellipse cx="242" cy="184" rx="13" ry="9" fill="#4e342e"/>
+      <!-- Distinct entry hole on outer pod -->
+      <circle cx="108" cy="232" r="14" fill="#1b110b" stroke="#8d6e63" stroke-width="3"/>
+      <!-- Distinct PINK bollworm larva inside -->
+      <g stroke="#880e4f" stroke-width="3">
+        <circle cx="176" cy="216" r="15" fill="#f48fb1"/>
+        <circle cx="198" cy="212" r="16" fill="#f06292"/>
+        <circle cx="220" cy="216" r="15" fill="#f48fb1"/>
+        <circle cx="238" cy="204" r="14" fill="#ec407a"/>
+        <circle cx="248" cy="188" r="12" fill="#ad1457"/>
+      </g>
+      <circle cx="252" cy="185" r="2.5" fill="#fff"/>
+      <!-- Pest badge triangle (no text) -->
+      <circle cx="332" cy="70" r="32" fill="#b91c1c" stroke="#fff" stroke-width="4"/>
+      <text x="332" y="81" text-anchor="middle" font-size="34">🐛</text>
+    
+</svg>

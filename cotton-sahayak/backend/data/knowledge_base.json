@@ -1,0 +1,648 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "crop": "Cotton (Gossypium spp.)",
+    "languages": ["en", "hi", "te"],
+    "safety_policy": {
+      "kb_only_advice": true,
+      "never_invent_chemicals_or_dosages": true,
+      "unverified_entry_label": "needs expert review",
+      "always_include_pesticide_safety": true,
+      "never_claim_certainty": true,
+      "kisan_call_centre": "1800-180-1551"
+    },
+    "global_pesticide_safety": {
+      "en": "Basic safety reminder: If you ever use a spray recommended by a qualified agriculture officer, read the bottle label carefully, wear a mask, gloves, and full-sleeve clothes, spray along the wind direction, do not eat or smoke while spraying, wash hands and face with soap afterwards, and keep bottles far away from children, livestock, and drinking water.",
+      "hi": "बुनियादी सुरक्षा सलाह: यदि किसी योग्य कृषि अधिकारी की सलाह से दवा का छिड़काव करें, तो बोतल का लेबल ध्यान से पढ़ें, मास्क, दस्ताने और पूरी बांह के कपड़े पहनें, हवा की दिशा में छिड़काव करें, छिड़काव के समय कुछ खाएं या धूम्रपान न करें, बाद में साबुन से हाथ-मुंह धोएं और दवा की बोतलों को बच्चों, पशुओं और पीने के पानी से दूर रखें।",
+      "te": "ప్రాథమిక భద్రతా సూచన: అర్హత కలిగిన వ్యవసాయ అధికారి సూచించిన మందును పిచికారీ చేసేటప్పుడు, సీసా లేబుల్‌ను జాగ్రత్తగా చదవండి, మాస్క్, గ్లౌజులు మరియు పూర్తి చేతుల బట్టలు ధరించండి, గాలి వీచే దిశలోనే పిచికారీ చేయండి, ఆ సమయంలో తినడం లేదా పొగత్రాగడం చేయకండి, తర్వాత సబ్బుతో చేతులు మరియు ముఖం కడుక్కోండి, మందు సీసాలను పిల్లలు, పశువులు మరియు తాగునీటికి దూరంగా ఉంచండి."
+    },
+    "notes": "All chemical dosage entries are intentionally left null and marked 'needs expert review' until verified by a qualified agronomist against current CIBRC / State Agricultural University recommendations. Do not read unverified dosages aloud to farmers."
+  },
+  "entries": [
+    {
+      "id": "seed_rot",
+      "category": "disease",
+      "name": {
+        "en": "Seed rot",
+        "hi": "बीज सड़न (सीड रॉट)",
+        "te": "విత్తన కుళ్ళు (సీడ్ రాట్)"
+      },
+      "crop_stages": ["seed", "germination", "sowing"],
+      "affected_parts": ["seed"],
+      "symptoms": {
+        "keywords": [
+          "seed rot", "rotten seed", "mushy seed", "not germinating", "poor germination",
+          "gap in field", "failed germination", "fungus on seed", "soft seed", "black seed",
+          "बीज सड़", "अंकुरण नहीं", "जम नहीं", "గెల మొలవలేదు", "విత్తనం కుళ్ళి", "మొలక రాలేదు"
+        ],
+        "en": "Seeds turn soft, mushy, or mouldy in the soil and fail to germinate, leaving empty gaps in the sowing row.",
+        "hi": "मिट्टी में बीज नरम, पिलपिले या फफूंद लगे हो जाते हैं और अंकुरित नहीं होते, जिससे कतारों में खाली जगह रह जाती है।",
+        "te": "మట్టిలో విత్తనాలు మెత్తగా, బూజు పట్టి కుళ్ళిపోతాయి మరియు మొలకెత్తవు, దాంతో వరుసలలో ఖాళీలు ఏర్పడతాయి."
+      },
+      "weather_triggers": ["excess rain", "waterlogging", "cool wet soil", "heavy soil moisture", "cloudy"],
+      "severity_level": "medium",
+      "escalation_triggers": ["field_spread_gt_30", "repeated_re_sowing_failure"],
+      "immediate_action": {
+        "en": "Drain standing water from the field right away. Gently dig a few ungerminated spots to check whether seeds are rotting or eaten by insects, and avoid sowing deeper than recommended.",
+        "hi": "खेत में जमा पानी तुरंत निकाल दें। कुछ खाली जगहों पर हल्के से मिट्टी हटाकर देखें कि बीज सड़ रहा है या कीड़े खा रहे हैं, और दोबारा बहुत गहरी बुवाई न करें।",
+        "te": "పొలంలో నిలిచిన నీటిని వెంటనే బయటకు పంపండి. మొలవని చోట్ల కొద్దిగా తవ్వి విత్తనం కుళ్ళిందో లేదా పురుగు తిన్నదో చూడండి, మరియు ఎక్కువ లోతుగా విత్తనాలు వేయకండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Improve field drainage and sow only healthy, certified seed when the soil is moist but not waterlogged. If gap-filling is needed, ask your agriculture officer about certified seed treatment options before sowing.",
+          "hi": "जल निकासी सुधारें और मिट्टी में हल्की नमी होने पर ही स्वस्थ व प्रमाणित बीज बोएं। खाली जगह दोबारा भरनी हो तो बुवाई से पहले कृषि अधिकारी से प्रमाणित बीज उपचार की जानकारी लें।",
+          "te": "నీటి పారుదల మెరుగుపరచండి మరియు నేలలో అధిక తడి లేకుండా తగిన తేమ ఉన్నప్పుడే ఆరోగ్యకరమైన, ధృవీకరించిన విత్తనాలు వేయండి. ఖాళీలు పూడ్చే ముందు వ్యవసాయ అధికారి నుండి విత్తన శుద్ధి సూచనలు తీసుకోండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Seed-treatment fungicide",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Confirm current CIBRC-approved cotton seed-treatment product and dosage with local State Agricultural University or agriculture officer."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Use certified, good-quality seeds with tested germination. Avoid sowing just before heavy rain forecasts and maintain proper ridge-and-furrow drainage.",
+        "hi": "अच्छी अंकुरण क्षमता वाले प्रमाणित बीज चुनें। भारी बारिश की संभावना से ठीक पहले बुवाई न करें और मेड़-नाली पद्धति से जल निकासी रखें।",
+        "te": "మంచి మొలక శాతం ఉన్న ధృవీకరించిన విత్తనాలనే వాడండి. భారీ వర్షం సూచన ఉన్నప్పుడు విత్తడం మానుకోండి మరియు నీరు నిలవకుండా కాలువలు ఏర్పాటు చేయండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "damping_off",
+      "category": "disease",
+      "name": {
+        "en": "Damping-off",
+        "hi": "आर्द्र गलन (डैंपिंग-ऑफ)",
+        "te": "మొక్క కుళ్ళు (డాంపింగ్-ఆఫ్)"
+      },
+      "crop_stages": ["seed", "seedling", "germination"],
+      "affected_parts": ["seed", "seedling", "stem", "root"],
+      "symptoms": {
+        "keywords": [
+          "damping off", "seedling collapse", "falls over", "stem rot at soil", "water soaked stem",
+          "thin stem", "collar rot", "seedlings dying", "toppling", "wet soil",
+          "पौधा गिर", "तना गल", "जमीन के पास सड़", "మొక్క పడిపోయింది", "కాండం కుళ్ళింది", "మొలక చనిపోతుంది"
+        ],
+        "en": "Young seedlings show water-soaked, brownish or pinched stems right at the soil line, then bend and collapse even though leaves may still look green.",
+        "hi": "छोटे पौधों का तना जमीन की सतह पर पानी से भीगा, भूरा या पतला हो जाता है और पौधा हरी पत्तियों के बावजूद गिरकर सूख जाता है।",
+        "te": "చిన్న మొక్కల కాండం నేల దగ్గర నీరు పట్టినట్లుగా, గోధుమ రంగులో సన్నగా మారి, ఆకులు పచ్చగానే ఉన్నా మొక్క వాలి పడిపోతుంది."
+      },
+      "weather_triggers": ["excess rain", "waterlogging", "high humidity", "cloudy", "cool wet weather"],
+      "severity_level": "high",
+      "escalation_triggers": ["field_spread_gt_30", "rapid_seedling_loss"],
+      "immediate_action": {
+        "en": "Stop heavy irrigation and immediately drain excess water from low-lying patches. Remove badly collapsed seedlings so fungal growth does not spread in wet soil.",
+        "hi": "अधिक सिंचाई रोकें और निचले हिस्सों से जमा पानी तुरंत निकालें। पूरी तरह गले हुए पौधों को बाहर निकाल दें ताकि नमी में फफूंद न फैले।",
+        "te": "అధిక నీటి తడులను ఆపివేయండి మరియు లోతట్టు ప్రాంతాలలో నిలిచిన నీటిని వెంటనే బయటకు పంపండి. పూర్తిగా కుళ్ళిన మొక్కలను తీసివేయండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Loosen the topsoil lightly once it dries enough so air can reach the seedling roots. Avoid piling wet mud around young stems, and ask your agriculture officer about biological or approved drenching options.",
+          "hi": "मिट्टी थोड़ी सूखने पर हल्की गुड़ाई करें ताकि जड़ों तक हवा पहुंचे। छोटे तनों के पास गीली मिट्टी न चढ़ाएं और जैविक या स्वीकृत उपचार के लिए कृषि अधिकारी से पूछें।",
+          "te": "నేల కొద్దిగా ఆరిన తర్వాత వేర్లకు గాలి ఆడేలా తేలికగా అంతర కృషి చేయండి. మొక్క కాండం చుట్టూ తడి మట్టి పోయకండి మరియు జీవ లేదా ఆమోదిత మందుల కోసం వ్యవసాయ అధికారిని సంప్రదించండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Soil-drench fungicide",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Verify approved fungicide and drenching volume with local agriculture officer / CIBRC label."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Avoid sowing too densely or too deeply. Keep fields well levelled for drainage, rotate cotton with non-host crops, and use certified treated seed.",
+        "hi": "बहुत घनी या गहरी बुवाई न करें। जल निकासी के लिए खेत समतल रखें, फसल चक्र अपनाएं और प्रमाणित उपचारित बीज बोएं।",
+        "te": "విత్తనాలను ఎక్కువ దగ్గరగా లేదా లోతుగా వేయకండి. పొలంలో నీరు నిలవకుండా చదును చేసి, పంట మార్పిడి పాటించండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "seedling_blight",
+      "category": "disease",
+      "name": {
+        "en": "Seedling blight",
+        "hi": "पौध झुलसा (सीडलिंग ब्लाइट)",
+        "te": "మొలక ఎండు తెగులు (సీడ్లింగ్ బ్లైట్)"
+      },
+      "crop_stages": ["seedling", "early vegetative"],
+      "affected_parts": ["seedling", "leaf", "stem"],
+      "symptoms": {
+        "keywords": [
+          "seedling blight", "brown spots on cotyledon", "dark streaks stem", "wilting seedling",
+          "scorched seedling", "yellow cotyledon", "dry spots young leaf", "stunted seedling",
+          "अंकुर झुलसा", "छोटे पौधे पर धब्बे", "బీజదళాలపై మచ్చలు", "చిన్న మొక్క ఎండిపోతుంది"
+        ],
+        "en": "Young seedlings show reddish-brown or dark spots on cotyledons and first leaves, dark lesions near the stem base, stunted growth, and eventual drying.",
+        "hi": "छोटे पौधों की पहली पत्तियों पर लाल-भूरे या काले धब्बे, तने के निचले हिस्से पर गहरे निशान, धीमी बढ़वार और बाद में पौधे का सूखना दिखता है।",
+        "te": "చిన్న మొక్కల తొలి ఆకులపై ఎరుపు-గోధుమ లేదా నల్ల మచ్చలు, కాండం అడుగుభాగంలో ముదురు మచ్చలు, పెరుగుదల ఆగిపోయి మొక్క ఎండిపోవడం కనిపిస్తుంది."
+      },
+      "weather_triggers": ["high humidity", "rain", "cool weather", "cloudy", "dew"],
+      "severity_level": "medium",
+      "escalation_triggers": ["field_spread_gt_30", "stem_girdling"],
+      "immediate_action": {
+        "en": "Remove excess standing water and inspect several rows to check how many seedlings are affected. Avoid unnecessary nitrogen fertilizer while seedlings are stressed.",
+        "hi": "खेत में जमा पानी हटाएं और कई कतारों में देखकर अंदाजा लगाएं कि कितने पौधे प्रभावित हैं। तनाव में रहे पौधों पर अतिरिक्त यूरिया अभी न डालें।",
+        "te": "నిలిచిన నీటిని తీసివేసి, కొన్ని వరుసలు పరిశీలించి ఎన్ని మొక్కలు దెబ్బతిన్నాయో గమనించండి. ఈ సమయంలో అదనపు యూరియా వేయకండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Maintain clean, weed-free inter-rows so air circulates around seedlings and leaves dry faster after rain. Remove and destroy severely blighted seedlings away from the field.",
+          "hi": "कतारों के बीच खरपतवार साफ रखें ताकि हवा चले और बारिश के बाद पत्तियां जल्दी सूखें। गंभीर रूप से झुलसे पौधों को खेत से दूर नष्ट कर दें।",
+          "te": "వరుసల మధ్య కలుపు లేకుండా శుభ్రంగా ఉంచండి, దీనివల్ల గాలి ఆడి వర్షం తర్వాత ఆకులు త్వరగా ఆరుతాయి. బాగా దెబ్బతిన్న మొక్కలను పొలం బయట నాశనం చేయండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Seedling blight fungicide / seed treatment",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Consult local KVK or agriculture officer for current approved product and dosage."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Sow healthy certified seed at recommended spacing, ensure good soil drainage, and remove previous cotton crop residues before the next season.",
+        "hi": "स्वस्थ प्रमाणित बीज उचित दूरी पर बोएं, जल निकासी ठीक रखें और अगली बुवाई से पहले पिछली कपास के अवशेष हटा दें।",
+        "te": "ఆరోగ్యకరమైన ధృవీకరించిన విత్తనాలను సరైన దూరంలో వేయండి, నీటి పారుదల బాగా ఉంచండి మరియు పాత పత్తి అవశేషాలను తొలగించండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "bacterial_blight",
+      "category": "disease",
+      "name": {
+        "en": "Bacterial blight (Angular leaf spot / Black arm)",
+        "hi": "जीवाणु झुलसा (बैक्टीरियल ब्लाइट / ब्लैक आर्म)",
+        "te": "బ్యాక్టీరియా ఆకుమచ్చ తెగులు (బ్లాక్ ఆర్మ్)"
+      },
+      "crop_stages": ["seedling", "vegetative", "flowering", "boll"],
+      "affected_parts": ["leaf", "stem", "boll", "seedling"],
+      "symptoms": {
+        "keywords": [
+          "angular spot", "water soaked spot", "black arm", "black stem", "vein blight",
+          "bacterial blight", "dark brown leaf spot", "boll lesion", "greasy spot", "square shaped spot",
+          "कोणीय धब्बे", "काला तना", "पानी जैसे धब्बे", "కోణాకార మచ్చలు", "నల్ల కాండం", "నీటి మచ్చలు"
+        ],
+        "en": "Small water-soaked, angular spots bounded by leaf veins that turn dark brown or black. It can also cause dark streaks on stems (black arm) and sunken dark spots on bolls.",
+        "hi": "पत्तियों की नसों के बीच पानी से भीगे कोणीय धब्बे जो बाद में गहरे भूरे या काले हो जाते हैं। तनों पर काली धारियां (ब्लैक आर्म) और टिंडों पर धंसे हुए काले धब्बे भी दिख सकते हैं।",
+        "te": "ఆకులపై ఈనెల మధ్య నీరు పట్టినట్లుగా కోణాకారపు మచ్చలు ఏర్పడి ముదురు గోధుమ లేదా నల్లగా మారుతాయి. కాండంపై నల్లని గీతలు (బ్లాక్ ఆర్మ్), కాయలపై లోతుగా నల్లని మచ్చలు కూడా రావచ్చు."
+      },
+      "weather_triggers": ["rain", "windy rain", "high humidity", "warm wet weather", "splashing rain"],
+      "severity_level": "medium",
+      "escalation_triggers": ["field_spread_gt_30", "boll_or_stem_phase"],
+      "immediate_action": {
+        "en": "Avoid walking through or working in the field when leaves are wet, as splashing and rubbing spread the bacteria quickly. Collect and bury fallen infected leaves away from healthy rows.",
+        "hi": "जब पत्तियां गीली हों तो खेत में काम या आना-जाना न करें, क्योंकि इससे जीवाणु तेजी से फैलता है। गिरी हुई संक्रमित पत्तियों को हटाकर दूर दबा दें।",
+        "te": "ఆకులు తడిగా ఉన్నప్పుడు పొలంలో తిరగడం లేదా పనులు చేయడం మానుకోండి, అలా చేస్తే బ్యాక్టీరియా త్వరగా వ్యాపిస్తుంది. రాలిన రోగగ్రస్త ఆకులను సేకరించి పొలం బయట పాతిపెట్టండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Avoid excessive nitrogen fertilizer and manage drainage. Because bacterial diseases do not respond to ordinary fungal sprays alone, ask an agriculture officer to confirm before choosing any bactericide or copper-based option.",
+          "hi": "अधिक यूरिया डालने से बचें और जल निकासी सुधारें। चूंकि जीवाणु रोग पर केवल साधारण फफूंदनाशक काम नहीं करते, इसलिए किसी भी दवा से पहले कृषि अधिकारी से पुष्टि कराएं।",
+          "te": "అధిక యూరియా వాడకాన్ని తగ్గించండి మరియు నీటి పారుదల సరిచేయండి. బ్యాక్టీరియా తెగులుకు సాధారణ ఫంగిసైడ్లు సరిపోవు కాబట్టి, మందు ఎంపికకు ముందు వ్యవసాయ అధికారిని సంప్రదించండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Bactericide / copper-based protectant",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Verify currently permitted bactericide/copper option (note regulatory status of antibiotics in your state) with an agriculture officer."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Grow tolerant or resistant cotton varieties, use certified disease-free seed, follow crop rotation, and destroy cotton stalks after harvest.",
+        "hi": "सहिष्णु किस्मों का चुनाव करें, रोगमुक्त प्रमाणित बीज बोएं, फसल चक्र अपनाएं और कटाई के बाद फसल के अवशेष नष्ट कर दें।",
+        "te": "తెగులును తట్టుకునే రకాలను వేయండి, ధృవీకరించిన విత్తనాలు వాడండి, పంట మార్పిడి పాటించండి మరియు కోత తర్వాత పత్తి కట్టెలను నాశనం చేయండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "fusarium_wilt",
+      "category": "disease",
+      "name": {
+        "en": "Fusarium wilt",
+        "hi": "फ्यूजेरियम उकठा (विल्ट)",
+        "te": "ఫ్యుజేరియం వడలు తెగులు (విల్ట్)"
+      },
+      "crop_stages": ["seedling", "vegetative", "flowering", "boll"],
+      "affected_parts": ["leaf", "stem", "root"],
+      "symptoms": {
+        "keywords": [
+          "fusarium", "wilt", "yellowing leaf", "drooping", "one side wilt", "brown ring stem",
+          "vascular browning", "drying plant", "patches wilting", "leaves hanging",
+          "उकठा", "पौधा मुरझा", "पीली पत्तियां", "ఒకవైపు ఎండిపో", "వడలిపోయింది", "ఆకులు పసుపు"
+        ],
+        "en": "Leaves turn yellow from the edges and droop, often starting on lower leaves or one side of the plant before the whole plant wilts. Splitting the stem lengthwise shows dark brown streaks inside.",
+        "hi": "पत्तियां किनारों से पीली होकर झुक जाती हैं, अक्सर पहले निचली पत्तियां या पौधे का एक हिस्सा मुरझाता है। तना चीरकर देखने पर अंदर गहरी भूरी धारियां दिखती हैं।",
+        "te": "ఆకులు అంచుల నుండి పసుపు రంగులోకి మారి వాలిపోతాయి, తరచుగా కింది ఆకులు లేదా మొక్క ఒక వైపు ముందుగా వడలుతుంది. కాండాన్ని నిలువుగా చీలిస్తే లోపల ముదురు గోధుమ గీతలు కనిపిస్తాయి."
+      },
+      "weather_triggers": ["warm soil", "moderate moisture", "drought stress", "acidic or sandy soil", "high temperature"],
+      "severity_level": "high",
+      "escalation_triggers": ["always_serious_vascular_disease", "field_spread_gt_30"],
+      "immediate_action": {
+        "en": "Carefully uproot a few badly wilted plants (do not shake soil onto healthy rows) and destroy them outside the field. Because wilt lives in soil and cannot be cured by foliar sprays, contact an agriculture officer to confirm.",
+        "hi": "गंभीर रूप से मुरझाए कुछ पौधों को सावधानी से उखाड़कर खेत से बाहर नष्ट कर दें और उनकी मिट्टी स्वस्थ कतारों पर न गिराएं। यह मिट्टी से होने वाला रोग है और पत्तियों पर छिड़काव से ठीक नहीं होता, इसलिए कृषि अधिकारी से संपर्क करें।",
+        "te": "బాగా వడలిపోయిన కొన్ని మొక్కలను జాగ్రత్తగా పీకి పొలం బయట నాశనం చేయండి, మట్టిని ఆరోగ్యకరమైన వరుసలపై రాలనీయకండి. ఇది మట్టి ద్వారా వచ్చే తెగులు, ఆకు పిచికారీతో నయం కాదు — వ్యవసాయ అధికారిని సంప్రదించండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Avoid moving irrigation water or farm tools directly from wilted patches to clean areas. Ask your agriculture officer or KVK about soil-testing, balanced potash nutrition, and Trichoderma-based soil/seed options for future crops.",
+          "hi": "मुरझाए हिस्सों से सिंचाई का पानी या औजार सीधे स्वस्थ हिस्से में न ले जाएं। अगली फसल के लिए मिट्टी जांच, संतुलित पोटाश और ट्राइकोडर्मा आधारित उपचार पर कृषि अधिकारी से सलाह लें।",
+          "te": "వడలిన భాగాల నుండి నీరు లేదా పనిముట్లను నేరుగా ఆరోగ్యకరమైన భాగాలకు తీసుకెళ్లకండి. తదుపరి పంట కోసం మట్టి పరీక్ష, సమతుల్య పొటాష్ మరియు ట్రైకోడెర్మా ఆధారిత పద్ధతులపై వ్యవసాయ అధికారి సలహా తీసుకోండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Soil-borne wilt management (not cured by foliar spray)",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Foliar sprays are ineffective; any soil drench/bioagent dosage requires local specialist verification."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Use wilt-resistant cotton varieties, rotate cotton with cereal crops like sorghum or maize, add well-decomposed farmyard manure, and maintain balanced soil nutrients.",
+        "hi": "उकठा-रोधी किस्में बोएं, ज्वार या मक्का जैसी अनाज फसलों के साथ फसल चक्र अपनाएं, अच्छी सड़ी गोबर खाद डालें और संतुलित पोषण रखें।",
+        "te": "వడలు తెగులును తట్టుకునే రకాలను ఎంచుకోండి, జొన్న లేదా మొక్కజొన్న వంటి పంటలతో మార్పిడి చేయండి మరియు బాగా కుళ్ళిన పశువుల ఎరువు వాడండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "verticillium_wilt",
+      "category": "disease",
+      "name": {
+        "en": "Verticillium wilt",
+        "hi": "वर्टिसिलियम उकठा (विल्ट)",
+        "te": "వెర్టిసిలియం వడలు తెగులు (విల్ట్)"
+      },
+      "crop_stages": ["vegetative", "flowering", "boll"],
+      "affected_parts": ["leaf", "stem", "root"],
+      "symptoms": {
+        "keywords": [
+          "verticillium", "tiger stripe", "yellow patch leaf", "brown leaf margin", "mottled leaf",
+          "cool weather wilt", "leaf drop", "vascular stain", "stunted flowering",
+          "चितकबरी पत्ती", "किनारा सूख", "ఆకుపై పసుపు మచ్చలు", "ఆకు అంచులు ఎండి", "పులి చారల"
+        ],
+        "en": "Yellowish patches appear between leaf veins and margins (a mottled or tiger-stripe look), followed by browning edges, drooping, and early leaf fall. Cutting the stem shows faint brownish streaking inside.",
+        "hi": "पत्तियों की नसों के बीच और किनारों पर पीले चितकबरे धब्बे बनते हैं, फिर किनारे भूरे होकर मुरझाते हैं और पत्तियां समय से पहले गिरने लगती हैं। तना काटने पर अंदर हल्की भूरी धारियां दिखती हैं।",
+        "te": "ఆకుల ఈనెల మధ్య మరియు అంచుల వద్ద పసుపు మచ్చలు ఏర్పడి, తర్వాత అంచులు గోధుమ రంగులోకి మారి ఆకులు ముందుగానే రాలిపోతాయి. కాండం కోసి చూస్తే లోపల తేలికపాటి గోధుమ గీతలు కనిపిస్తాయి."
+      },
+      "weather_triggers": ["cool weather", "moderate temperature", "excess irrigation", "cloudy", "heavy black soil"],
+      "severity_level": "high",
+      "escalation_triggers": ["always_serious_vascular_disease", "field_spread_gt_30"],
+      "immediate_action": {
+        "en": "Avoid over-irrigating affected patches and skip extra nitrogen fertilizer, which worsens wilting. Mark affected zones so you can avoid spreading infected soil, and ask an agriculture officer to confirm against Fusarium wilt.",
+        "hi": "प्रभावित हिस्सों में अधिक सिंचाई और अतिरिक्त यूरिया से बचें, इससे रोग बढ़ता है। प्रभावित हिस्से को चिह्नित करें और फ्यूजेरियम उकठा से अंतर जानने के लिए कृषि अधिकारी से जांच कराएं।",
+        "te": "దెబ్బతిన్న ప్రాంతాలలో అధిక నీరు మరియు అదనపు యూరియా ఇవ్వకండి. ఆ ప్రాంతాలను గుర్తించి, ఇది ఫ్యుజేరియం వడలు తెగులు కాదని నిర్ధారించుకోవడానికి వ్యవసాయ అధికారితో పరీక్ష చేయించండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Clear fallen leaves and plant debris after harvest rather than ploughing them back into infected patches. Rotate with grass or cereal crops and discuss resistant varieties with your agriculture officer.",
+          "hi": "कटाई के बाद संक्रमित पत्तियां और अवशेष खेत से बाहर हटाएं। अगली बार अनाज या घास वाली फसल बोएं और सहिष्णु किस्मों पर कृषि अधिकारी से चर्चा करें।",
+          "te": "కోత తర్వాత రాలిన ఆకులు, పత్తి అవశేషాలను పొలం బయటకు తీయండి. తదుపరి సీజన్‌లో జొన్న/మొక్కజొన్న వంటి పంటలతో మార్పిడి చేసి తట్టుకునే రకాలపై అధికారిని సంప్రదించండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Soil-borne wilt management (specialist confirmation needed)",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "No verified curative foliar dosage; requires field confirmation by an agriculture officer."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Plant tolerant cotton cultivars, practise long crop rotation with cereals, avoid excessive irrigation or nitrogen, and keep field tools clean between plots.",
+        "hi": "सहिष्णु किस्मों का चयन करें, अनाज फसलों के साथ लंबा फसल चक्र रखें, अधिक पानी व नाइट्रोजन से बचें और औजार साफ रखें।",
+        "te": "తట్టుకునే రకాలను వేయండి, తృణధాన్యాలతో పంట మార్పిడి చేయండి, అధిక నీరు మరియు నత్రజనిని నివారించండి మరియు పనిముట్లను శుభ్రంగా ఉంచండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "root_rot",
+      "category": "disease",
+      "name": {
+        "en": "Root rot",
+        "hi": "जड़ गलन (रूट रॉट)",
+        "te": "వేరు కుళ్ళు (రూట్ రాట్)"
+      },
+      "crop_stages": ["seedling", "vegetative", "flowering", "boll"],
+      "affected_parts": ["root", "stem", "leaf"],
+      "symptoms": {
+        "keywords": [
+          "root rot", "sudden wilt", "pulls out easily", "shredded bark", "black root", "rotten root",
+          "dead patches", "circular patch", "yellow shredded root", "dry root", "charcoal rot",
+          "अचानक सूख", "जड़ सड़", "आसानी से उखड़", "వేరు కుళ్ళి", "సులభంగా పీకివేయ", "గుండ్రంగా ఎండిపో"
+        ],
+        "en": "Plants wilt and dry up suddenly in circular patches while leaves remain attached. Pulling a plant out is unusually easy, and the bark of the root looks shredded, dark brown, or blackened.",
+        "hi": "खेत में गोल चकत्तों में पौधे अचानक मुरझाकर सूख जाते हैं और पत्तियां पौधे पर ही लगी रहती हैं। पौधा आसानी से उखड़ जाता है और जड़ की छाल सड़ी, भूरी या काली रेशेदार दिखती है।",
+        "te": "పొలంలో గుండ్రని భాగాలలో మొక్కలు ఒక్కసారిగా వడలి ఎండిపోతాయి, ఆకులు మొక్కపైనే ఉంటాయి. మొక్కను లాగితే చాలా సులభంగా ఊడివస్తుంది, వేరు బెరడు నల్లగా లేదా గోధుమ రంగులో కుళ్ళి పీచులా ఉంటుంది."
+      },
+      "weather_triggers": ["high temperature", "dry soil", "drought stress", "sudden rain after heat", "water stress"],
+      "severity_level": "high",
+      "escalation_triggers": ["always_serious_root_disease", "field_spread_gt_30"],
+      "immediate_action": {
+        "en": "Uproot and destroy dead plants in the affected patch so soil fungus does not spread further. Check irrigation uniformity and avoid severe drought stress followed by flooding. Consult an agriculture officer promptly.",
+        "hi": "प्रभावित हिस्से के सूखे पौधों को उखाड़कर नष्ट करें ताकि फफूंद आगे न फैले। सिंचाई संतुलित रखें — तेज सूखे के बाद अचानक भरकर पानी न दें। तुरंत कृषि अधिकारी से सलाह लें।",
+        "te": "ఎండిపోయిన మొక్కలను పీకి నాశనం చేయండి. నీటి తడులు సమతుల్యంగా ఇవ్వండి — తీవ్ర ఎండ తర్వాత ఒక్కసారిగా ఎక్కువ నీరు నింపకండి. వెంటనే వ్యవసాయ అధికారిని సంప్రదించండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Do not plough dead patches straight into healthy areas. Ask your agriculture officer or KVK about soil solarization, farmyard manure, and Trichoderma-based soil application for next season.",
+          "hi": "सूखे चकत्तों से जुताई सीधे स्वस्थ हिस्से में न करें। अगले सीजन के लिए मिट्टी का सौर्यीकरण, गोबर खाद और ट्राइकोडर्मा उपचार पर कृषि अधिकारी से पूछें।",
+          "te": "ఎండిపోయిన భాగాల మట్టిని ఆరోగ్యకరమైన ప్రాంతానికి కలపకండి. తదుపరి సీజన్ కోసం సాయిల్ సోలరైజేషన్, పశువుల ఎరువు మరియు ట్రైకోడెర్మాపై వ్యవసాయ అధికారి సలహా తీసుకోండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Soil-drench fungicide (spot application)",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Confirm approved soil-drench product and dosage with local State Agricultural University before sharing."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Avoid sowing too early in very hot soils, intercrop with crops like sorghum or moth bean where recommended locally, apply organic manure, and follow multi-year crop rotation.",
+        "hi": "बहुत गर्म मिट्टी में जल्दी बुवाई से बचें, स्थानीय सलाह अनुसार ज्वार या मोठ के साथ अंतःफसल लें, जैविक खाद डालें और फसल चक्र अपनाएं।",
+        "te": "అతి వేడి నేలలో త్వరగా విత్తకండి, స్థానిక సలహా ప్రకారం అంతర పంటలు వేయండి, సేంద్రీయ ఎరువులు వాడండి మరియు పంట మార్పిడి పాటించండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "grey_mildew",
+      "category": "disease",
+      "name": {
+        "en": "Grey mildew (Dahiya disease)",
+        "hi": "सफेद धब्बा / दहिया रोग (ग्रे मिल्ड्यू)",
+        "te": "బూడిద తెగులు / దహియా (గ్రే మిల్డ్యూ)"
+      },
+      "crop_stages": ["vegetative", "flowering", "boll", "late season"],
+      "affected_parts": ["leaf"],
+      "symptoms": {
+        "keywords": [
+          "grey mildew", "white powder", "powdery", "dahiya", "underside white", "frosty leaf",
+          "pale angular", "ash grey", "premature leaf drop", "curd like",
+          "सफेद पाउडर", "दहिया", "పొడి", "తెల్లని పొడి", "బూడిద తెగులు", "ఆకు కింది భాగంలో తెల్లగా"
+        ],
+        "en": "Pale angular spots on upper leaf surfaces with a white, frosty, powder-like coating on the underside of lower and older leaves. Heavily affected leaves turn yellowish and drop early.",
+        "hi": "ऊपरी सतह पर हल्के कोणीय धब्बे और पुरानी पत्तियों की निचली सतह पर सफेद दही या पाउडर जैसी परत दिखाई देती है। ज्यादा असर होने पर पत्तियां पीली होकर झड़ जाती हैं।",
+        "te": "ఆకుల పైభాగంలో లేత కోణాకార మచ్చలు మరియు కింది పాత ఆకుల అడుగుభాగంలో తెల్లని పొడి లేదా మంచులాంటి పూత కనిపిస్తుంది. తీవ్రంగా ఉంటే ఆకులు పసుపు రంగులోకి మారి రాలిపోతాయి."
+      },
+      "weather_triggers": ["high humidity", "morning dew", "cloudy", "cool night", "late monsoon"],
+      "severity_level": "medium",
+      "escalation_triggers": ["field_spread_gt_30", "heavy_defoliation"],
+      "immediate_action": {
+        "en": "Remove overgrown weeds and check the lower canopy first, because grey mildew usually starts on shaded older leaves. Keep irrigation moderate so the canopy does not stay constantly damp.",
+        "hi": "खरपतवार साफ करें और पहले निचली पत्तियों की जांच करें, क्योंकि दहिया रोग अक्सर छाया वाली पुरानी पत्तियों से शुरू होता है। अत्यधिक सिंचाई न करें।",
+        "te": "కలుపు తీసివేసి ముందుగా కింది ఆకులను పరిశీలించండి, ఎందుకంటే ఈ తెగులు నీడ ఉన్న పాత ఆకుల నుండే మొదలవుతుంది. అధిక తడి ఇవ్వకండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Avoid excessive nitrogen fertilizer and promote airflow between plants. Collect severely affected fallen leaves where practical, and consult an agriculture officer if more than a few lower leaves show spreading white coating.",
+          "hi": "अधिक यूरिया से बचें और पौधों के बीच हवा का बहाव बनाए रखें। ज्यादा खराब गिरी पत्तियों को हटाएं और सफेद परत फैलने पर कृषि अधिकारी से संपर्क करें।",
+          "te": "అధిక యూరియా వాడకాన్ని నివారించండి మరియు మొక్కల మధ్య గాలి ఆడేలా చూడండి. బాగా దెబ్బతిన్న రాలిన ఆకులను తీసివేసి, పొడి వ్యాపిస్తే వ్యవసాయ అధికారిని సంప్రదించండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Foliar fungicide for grey mildew",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Verify approved wettable sulphur / fungicide product and dosage with local State Agricultural University before quoting."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Maintain recommended plant spacing for good sunlight and air movement, avoid dense vegetative growth from excess nitrogen, and remove crop debris after harvest.",
+        "hi": "सूरज की रोशनी व हवा के लिए उचित दूरी पर बुवाई करें, अधिक नाइट्रोजन न डालें और कटाई के बाद अवशेष साफ करें।",
+        "te": "ఎండ మరియు గాలి బాగా తగిలేలా సరైన దూరంలో నాటండి, అధిక నత్రజని వేయకండి మరియు కోత తర్వాత పంట అవశేషాలను తొలగించండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "alternaria_leaf_spot",
+      "category": "disease",
+      "name": {
+        "en": "Alternaria leaf spot",
+        "hi": "अल्टरनेरिया पत्ती धब्बा",
+        "te": "ఆల్టర్నేరియా ఆకుమచ్చ తెగులు"
+      },
+      "crop_stages": ["seedling", "vegetative", "flowering", "boll"],
+      "affected_parts": ["leaf", "boll"],
+      "symptoms": {
+        "keywords": [
+          "alternaria", "concentric ring", "target spot", "bulls eye", "brown circular spot",
+          "dry brown spot", "cracked spot", "shot hole", "leaf drying", "purple border",
+          "गोल धब्बे", "छल्लेदार धब्बे", "भूरे धब्बे", "వలయాకార మచ్చలు", "గోధుమ గుండ్రని మచ్చలు", "ఆకు రాలిపోతుంది"
+        ],
+        "en": "Small circular brown spots with a darker border and faint target-like concentric rings inside. Spots often dry out, crack, or merge, causing older leaves to turn yellow and drop.",
+        "hi": "पत्तियों पर गहरे किनारे वाले छोटे गोल भूरे धब्बे जिनके भीतर छल्ले जैसे निशान दिखते हैं। धब्बे सूखकर फट सकते हैं या आपस में मिलकर पुरानी पत्तियों को गिरा देते हैं।",
+        "te": "ఆకులపై ముదురు అంచుతో చిన్న గుండ్రని గోధుమ మచ్చలు, లోపల వలయాల (టార్గెట్) మాదిరి గీతలు ఉంటాయి. మచ్చలు ఎండి పగిలిపోవడం లేదా కలిసిపోయి ఆకులు పసుపు రంగులోకి మారి రాలిపోవడం జరుగుతుంది."
+      },
+      "weather_triggers": ["high humidity", "warm weather", "intermittent rain", "dew", "cloudy"],
+      "severity_level": "medium",
+      "escalation_triggers": ["field_spread_gt_30", "heavy_boll_stage_defoliation"],
+      "immediate_action": {
+        "en": "Inspect lower and middle leaves to estimate how widely spots have spread. Remove severely infected lower leaves when dry and avoid heavy late-season nitrogen fertilizer.",
+        "hi": "निचली और बीच की पत्तियां देखकर अंदाजा लगाएं कि धब्बे कितने फैले हैं। सूखे समय में अधिक संक्रमित निचली पत्तियां हटाएं और देर से अतिरिक्त यूरिया न दें।",
+        "te": "కింది మరియు మధ్య ఆకులను చూసి మచ్చలు ఎంతవరకు వ్యాపించాయో గమనించండి. ఆకులు ఆరి ఉన్నప్పుడు బాగా దెబ్బతిన్న కింది ఆకులను తీసివేసి, అదనపు యూరియా వేయకండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Maintain balanced crop nutrition (especially potassium) and clean weeds that trap humidity. If spots are spreading rapidly onto upper leaves or bolls, ask an agriculture officer to confirm the right fungicide.",
+          "hi": "संतुलित पोषण (विशेषकर पोटाश) बनाए रखें और नमी रोकने वाले खरपतवार हटाएं। यदि धब्बे ऊपरी पत्तियों या टिंडों तक तेजी से फैल रहे हों तो सही दवा के लिए कृषि अधिकारी से पूछें।",
+          "te": "సమతుల్య పోషకాలు (ముఖ్యంగా పొటాష్) అందించండి మరియు తేమను నిల్వ చేసే కలుపును తొలగించండి. మచ్చలు పై ఆకులు లేదా కాయలకు వ్యాపిస్తుంటే వ్యవసాయ అధికారిని సంప్రదించండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Foliar fungicide for Alternaria leaf spot",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Verify approved fungicide and dosage with local State Agricultural University or CIBRC label."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Use healthy certified seed, practise crop rotation, maintain proper plant spacing, avoid moisture stress, and clear old cotton crop residues after harvest.",
+        "hi": "स्वस्थ प्रमाणित बीज बोएं, फसल चक्र अपनाएं, उचित दूरी रखें, पानी की कमी या अधिकता से बचें और कटाई के बाद अवशेष नष्ट करें।",
+        "te": "ఆరోగ్యకరమైన విత్తనాలు వాడండి, పంట మార్పిడి చేయండి, సరైన దూరం పాటించండి మరియు కోత తర్వాత పాత అవశేషాలను తొలగించండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "cotton_leaf_curl",
+      "category": "disease",
+      "name": {
+        "en": "Cotton leaf curl disease (CLCuD)",
+        "hi": "कपास पत्ती मरोड़ रोग (लीफ कर्ल)",
+        "te": "పత్తి ఆకు ముడుత తెగులు (లీఫ్ కర్ల్)"
+      },
+      "crop_stages": ["seedling", "vegetative", "flowering"],
+      "affected_parts": ["leaf", "stem"],
+      "symptoms": {
+        "keywords": [
+          "leaf curl", "curled leaf", "upward curl", "thickened vein", "enation", "cup shaped leaf",
+          "stunted plant", "whitefly", "viral", "crinkled leaf", "dark green curl",
+          "पत्ती मुड़", "लीफ कर्ल", "मोटा नस", "ఆకు ముడుత", "ఆకు పైకి ముడుచు", "ఈనెలు లావుగా"
+        ],
+        "en": "Leaves curl upward or downward into a cup shape, veins thicken and look dark green underneath, small leaf-like outgrowths may form on undersides, and plant growth becomes stunted. It is spread by whiteflies.",
+        "hi": "पत्तियां ऊपर या नीचे की ओर कप जैसी मुड़ जाती हैं, निचली नसें मोटी व गहरी हरी दिखती हैं, छोटे पत्तिनुमा उभार बन सकते हैं और पौधा बौना रह जाता है। यह सफेद मक्खी से फैलता है।",
+        "te": "ఆకులు పైకి లేదా కిందికి గిన్నె ఆకారంలో ముడుచుకుపోతాయి, కింది ఈనెలు లావుగా ముదురు ఆకుపచ్చగా మారుతాయి, మొక్క ఎదుగుదల ఆగిపోతుంది. ఇది తెల్లదోమ ద్వారా వ్యాపిస్తుంది."
+      },
+      "weather_triggers": ["warm dry weather", "high temperature", "low rainfall", "whitefly buildup", "humid spells"],
+      "severity_level": "high",
+      "escalation_triggers": ["always_serious_viral_disease", "field_spread_gt_30"],
+      "immediate_action": {
+        "en": "Because this is a viral disease, no spray can cure already curled plants. Uproot and destroy severely affected young plants early so they do not spread the virus, and check leaf undersides for whiteflies. Contact an agriculture officer immediately.",
+        "hi": "यह एक विषाणु (वायरस) रोग है, इसलिए पहले से मुड़े हुए पौधे किसी दवा से ठीक नहीं होते। संक्रमण रोकने के लिए गंभीर रूप से प्रभावित छोटे पौधों को उखाड़कर नष्ट करें और पत्तियों के नीचे सफेद मक्खी देखें। तुरंत कृषि अधिकारी से संपर्क करें।",
+        "te": "ఇది వైరస్ తెగులు కాబట్టి, ఇప్పటికే ముడుచుకున్న మొక్కలు ఏ మందుతోనూ నయం కావు. వ్యాప్తిని ఆపడానికి తీవ్రంగా దెబ్బతిన్న చిన్న మొక్కలను పీకి నాశనం చేయండి మరియు ఆకు కింది భాగంలో తెల్లదోమ ఉన్నదో చూడండి. వెంటనే వ్యవసాయ అధికారిని సంప్రదించండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Focus on removing alternate weed hosts along field bunds and monitoring whiteflies with yellow sticky traps. Do not repeatedly spray unapproved cocktails, as they can worsen whitefly outbreaks. Ask your agriculture officer for local whitefly management guidance.",
+          "hi": "खेत की मेड़ों पर खरपतवार साफ करें और सफेद मक्खी पर नजर रखने के लिए पीले चिपचिपे जाल लगाएं। बिना सलाह के मिली-जुली दवाओं का बार-बार छिड़काव न करें, इससे सफेद मक्खी बढ़ सकती है। कृषि अधिकारी से स्थानीय नियंत्रण सलाह लें।",
+          "te": "గట్లపై ఉన్న కలుపును శుభ్రం చేయండి మరియు తెల్లదోమను గమనించడానికి పసుపు జిగురు అట్టలు పెట్టండి. సలహా లేకుండా రకరకాల మందులను కలిపి పిచికారీ చేయకండి. తెల్లదోమ నియంత్రణకు వ్యవసాయ అధికారి సలహా తీసుకోండి."
+        },
+        "chemical_options": [
+          {
+            "label": "Vector (whitefly) management — no direct cure for virus",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Verify current state-recommended whitefly management option and dosage; never claim a chemical cures the virus."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Plant tolerant or resistant cotton varieties recommended for your region, sow on time within the recommended window, keep field bunds weed-free, and monitor whiteflies early.",
+        "hi": "अपने क्षेत्र के लिए अनुशंसित सहिष्णु किस्में बोएं, सही समय पर बुवाई करें, मेड़ों को खरपतवार मुक्त रखें और शुरुआत से ही सफेद मक्खी की निगरानी करें।",
+        "te": "మీ ప్రాంతానికి సిఫార్సు చేసిన తట్టుకునే రకాలను వేయండి, సరైన సమయంలో విత్తండి, గట్లపై కలుపు లేకుండా ఉంచండి మరియు ముందు నుండే తెల్లదోమను గమనించండి."
+      },
+      "source_reference": "General cotton pathology guidance (needs local SAU verification)"
+    },
+    {
+      "id": "pink_bollworm",
+      "category": "pest",
+      "name": {
+        "en": "Pink bollworm (Pest)",
+        "hi": "गुलाबी सुंडी / पिंक बॉलवर्म (कीट)",
+        "te": "గులాబీ రంగు పురుగు / పింక్ బోల్‌వార్మ్ (పురుగు)"
+      },
+      "crop_stages": ["flowering", "squaring", "boll", "late season"],
+      "affected_parts": ["boll", "flower", "seed"],
+      "symptoms": {
+        "keywords": [
+          "pink bollworm", "pink worm", "rosette flower", "hole in boll", "damaged lint",
+          "stained cotton", "bad boll opening", "larva inside boll", "bollworm", "worm in seed",
+          "गुलाबी सुंडी", "फूल बंद", "टिंडे में छेद", "గులాబీ పురుగు", "కాయలో రంధ్రం", "రోసెట్ పువ్వు"
+        ],
+        "en": "Flowers may stay twisted or closed like a rosette. Small entry holes can appear on bolls, and opening a boll reveals a pinkish caterpillar feeding inside seeds, staining the lint and causing poor boll opening. Note: this is an insect pest, not a fungal disease.",
+        "hi": "फूल गुलाब की कली की तरह मुड़े या बंद रह जाते हैं। टिंडों पर छोटे छेद दिख सकते हैं और टिंडा खोलने पर अंदर गुलाबी रंग की सुंडी बीज खाती हुई मिलती है, जिससे रुई खराब होती है। ध्यान दें: यह एक कीट है, रोग नहीं।",
+        "te": "పూలు గులాబీ మొగ్గలా ముడుచుకుని ఉంటాయి. కాయలపై చిన్న రంధ్రాలు కనిపించవచ్చు, కాయను విప్పి చూస్తే లోపల గులాబీ రంగు పురుగు విత్తనాలను తింటూ పత్తి దూదిని పాడుచేస్తుంది. గమనిక: ఇది పురుగు (పెస్ట్), తెగులు కాదు."
+      },
+      "weather_triggers": ["warm weather", "late season", "post monsoon", "humid", "extended crop"],
+      "severity_level": "high",
+      "escalation_triggers": ["pest_above_threshold", "field_spread_gt_30"],
+      "immediate_action": {
+        "en": "Install pheromone traps to monitor adult moths and inspect 20 randomly picked green bolls and rosette flowers to check infestation level before spraying. Collect and destroy fallen rosette flowers and badly damaged bolls.",
+        "hi": "नर पतंगों की निगरानी के लिए फेरोमोन ट्रैप लगाएं और छिड़काव से पहले लगभग 20 हरे टिंडों व बंद फूलों की जांच करके कीट का स्तर देखें। गिरे हुए व खराब फूल-टिंडे इकट्ठा करके नष्ट कर दें।",
+        "te": "పురుగు ఉధృతిని తెలుసుకోవడానికి ఫెరోమోన్ ట్రాప్‌లు పెట్టండి, పిచికారీ చేసే ముందు సుమారు 20 పచ్చి కాయలు మరియు ముడుచుకున్న పూలను పరీక్షించండి. రాలిన పాడైన పూలు, కాయలను నాశనం చేయండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Use integrated pest management: pheromone traps for monitoring/mass trapping, hand-picking rosette flowers, and avoiding unnecessary early broad-spectrum sprays that kill natural beneficial insects. Ask your agriculture officer when infestation crosses the local Economic Threshold Level (ETL).",
+          "hi": "एकीकृत कीट प्रबंधन अपनाएं: फेरोमोन ट्रैप लगाएं, रोसेट फूल तोड़कर नष्ट करें और शुरुआती समय में अनावश्यक तेज दवाओं से बचें ताकि मित्र कीट बचे रहें। स्थानीय आर्थिक क्षति स्तर (ETL) पार होने पर कृषि अधिकारी से सही उपाय पूछें।",
+          "te": "సమీకృత సస్యరక్షణ పాటించండి: ఫెరోమోన్ ట్రాప్‌లు వాడండి, రోసెట్ పూలను తీసివేయండి మరియు మిత్ర పురుగులను చంపే అనవసర పిచికారీలను నివారించండి. పురుగు ఉధృతి పరిమితి దాటితే వ్యవసాయ అధికారి సలహా తీసుకోండి."
+        },
+        "chemical_options": [
+          {
+            "label": "ETL-based pink bollworm insecticide",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Verify current state-recommended insecticide group and dosage (for resistance management) with agriculture officer / CIBRC."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Follow timely sowing, avoid extending the crop unnecessarily past its normal duration, destroy or graze crop residues cleanly after final picking, and do not store infested seed cotton near fields.",
+        "hi": "समय पर बुवाई करें, फसल को अनावश्यक लंबा न खींचें, आखिरी चुनाई के बाद अवशेषों का सुरक्षित निपटान करें और संक्रमित कपास खेत के पास न रखें।",
+        "te": "సరైన సమయానికి విత్తండి, పంట కాలాన్ని అనవసరంగా పొడిగించకండి, చివరి కోత తర్వాత పత్తి కట్టెలను నాశనం చేయండి."
+      },
+      "source_reference": "General cotton IPM guidance (needs local SAU verification)"
+    },
+    {
+      "id": "sucking_pests",
+      "category": "pest",
+      "name": {
+        "en": "Sucking pests — aphids, jassids, thrips, whitefly (Pest)",
+        "hi": "रस चूसक कीट — माहू, जैसिड, थ्रिप्स, सफेद मक्खी (कीट)",
+        "te": "రసం పీల్చే పురుగులు — పేనుబంక, పచ్చదోమ, తామరపురుగు, తెల్లదోమ (పురుగు)"
+      },
+      "crop_stages": ["seedling", "vegetative", "flowering", "boll"],
+      "affected_parts": ["leaf", "seedling", "boll"],
+      "symptoms": {
+        "keywords": [
+          "sucking pest", "aphid", "jassid", "thrip", "whitefly", "sticky leaf", "honeydew",
+          "black sooty", "leaf curl down", "silvery leaf", "tiny green insect", "yellow margin",
+          "hopper burn", "white fly", "small bugs underside",
+          "माहू", "जैसिड", "थ्रिप्स", "सफेद मक्खी", "चिपचिपी पत्ती", "పేనుబంక", "పచ్చదోమ", "తెల్లదోమ", "తామరపురుగు", "జిగురు ఆకు"
+        ],
+        "en": "Tiny green, yellow, dark, or white insects under leaves cause yellowing margins, curling, silvery streaks, or sticky honeydew with black sooty mould. Note: these are insect pests, not a plant disease.",
+        "hi": "पत्तियों की निचली सतह पर छोटे हरे, पीले, काले या सफेद कीट दिखते हैं, जिससे किनारे पीले पड़ना, पत्ती मुड़ना, चांदी जैसी चमक या चिपचिपा पदार्थ व काली फफूंद दिखती है। ध्यान दें: ये कीट हैं, रोग नहीं।",
+        "te": "ఆకుల కింది భాగంలో చిన్న ఆకుపచ్చ, పసుపు, నల్ల లేదా తెల్ల పురుగులు కనిపించి, ఆకు అంచులు పసుపు రంగులోకి మారడం, ముడుచుకోవడం, వెండి రంగు గీతలు లేదా జిగురు మరియు నల్ల మసి ఏర్పడుతుంది. గమనిక: ఇవి పురుగులు, తెగులు కాదు."
+      },
+      "weather_triggers": ["dry weather", "warm weather", "high humidity", "cloudy", "prolonged dry spell"],
+      "severity_level": "medium",
+      "escalation_triggers": ["pest_above_threshold", "field_spread_gt_30", "whitefly_virus_risk"],
+      "immediate_action": {
+        "en": "Check the undersides of young and middle leaves in several spots to identify whether whiteflies, aphids, jassids, or thrips are present. Avoid spraying blindly without checking pest counts first.",
+        "hi": "खेत में कई जगहों पर ऊपरी और बीच की पत्तियों की निचली सतह देखें कि सफेद मक्खी, माहू, जैसिड या थ्रिप्स कौन सा कीट है। गिनती देखे बिना अंदाजे से छिड़काव न करें।",
+        "te": "పొలంలో కొన్ని చోట్ల చిన్న మరియు మధ్య ఆకుల కింది భాగాన్ని పరిశీలించి తెల్లదోమ, పేనుబంక, పచ్చదోమ లేదా తామరపురుగులో ఏది ఉందో గుర్తించండి. సంఖ్య చూడకుండా అంచనాతో పిచికారీ చేయకండి."
+      },
+      "treatment": {
+        "cultural_and_biological": {
+          "en": "Set up yellow sticky traps for whiteflies/aphids and blue sticky traps for thrips. Preserve helpful natural predators like ladybird beetles, and reduce excessive nitrogen fertilizer. Ask your agriculture officer about neem-based or ETL-based approved options.",
+          "hi": "सफेद मक्खी/माहू के लिए पीले और थ्रिप्स के लिए नीले चिपचिपे जाल लगाएं। लेडीबर्ड बीटल जैसे मित्र कीट बचाएं और अधिक यूरिया न डालें। नीम आधारित या स्वीकृत उपाय के लिए कृषि अधिकारी से सलाह लें।",
+          "te": "తెల్లదోమ/పేనుబంక కోసం పసుపు, తామరపురుగు కోసం నీలం రంగు జిగురు అట్టలు పెట్టండి. అక్షింతల పురుగు వంటి మిత్ర పురుగులను కాపాడండి మరియు అధిక యూరియా వేయకండి. వేప ఆధారిత లేదా ఆమోదిత మందుల కోసం వ్యవసాయ అధికారిని సంప్రదించండి."
+        },
+        "chemical_options": [
+          {
+            "label": "ETL-based selective sucking-pest management",
+            "active_ingredient": null,
+            "dosage": null,
+            "verification_status": "needs expert review",
+            "do_not_read_dosage": true,
+            "review_note": "Verify pest-specific selective product and dosage with local agriculture officer; avoid unapproved tank mixes."
+          }
+        ]
+      },
+      "prevention": {
+        "en": "Avoid excessive nitrogen, keep field bunds free of host weeds, encourage beneficial insects, and avoid broad-spectrum early sprays that trigger pest resurgence.",
+        "hi": "अधिक नाइट्रोजन से बचें, मेड़ों पर खरपतवार साफ रखें, मित्र कीटों को बढ़ावा दें और शुरुआती अवस्था में तेज दवाओं से बचें।",
+        "te": "అధిక నత్రజని వాడకండి, గట్లపై కలుపును తొలగించండి, మిత్ర పురుగులను ప్రోత్సహించండి మరియు ముందు దశలో అనవసర తీవ్ర మందులను వాడకండి."
+      },
+      "source_reference": "General cotton IPM guidance (needs local SAU verification)"
+    }
+  ]
+}

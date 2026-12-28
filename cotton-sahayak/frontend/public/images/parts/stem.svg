@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="100%" stop-color="#c8e6c9"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e472b"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="leafy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cddc39"/>
+      <stop offset="100%" stop-color="#8d6e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  
+      <rect x="0" y="315" width="400" height="85" fill="url(#soil)"/>
+      <path d="M188 325 C186 240 190 140 192 50 L212 50 C214 140 218 240 220 325 Z" fill="#3b7a38" stroke="#1e461d" stroke-width="4"/>
+      <path d="M196 225 Q130 195 85 155" stroke="#3b7a38" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <path d="M210 185 Q280 155 322 115" stroke="#3b7a38" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <path d="M194 125 Q145 95 112 72" stroke="#4d8f49" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <circle cx="84" cy="154" r="24" fill="#2e7d32"/>
+      <circle cx="322" cy="114" r="24" fill="#2e7d32"/>
+      <circle cx="110" cy="70" r="18" fill="#43a047"/>
+      <rect x="172" y="196" width="60" height="44" rx="10" fill="none" stroke="#ffeb3b" stroke-width="6" stroke-dasharray="10 6"/>
+      <path d="M188 325 L220 325" stroke="#2d190a" stroke-width="6"/>
+    
+</svg>

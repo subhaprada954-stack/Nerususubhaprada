@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3f2fd"/>
+      <stop offset="100%" stop-color="#c8e6c9"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e472b"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="leafy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cddc39"/>
+      <stop offset="100%" stop-color="#8d6e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  
+      <rect x="0" y="140" width="400" height="260" fill="url(#soil)"/>
+      <path d="M0 140 Q100 128 200 140 T400 140" fill="#4d8f49"/>
+      <path d="M184 55 L216 55 L212 145 L188 145 Z" fill="#3b7a38" stroke="#1e461d" stroke-width="3"/>
+      <path d="M188 140 Q140 120 115 80 Q155 75 188 118 Z" fill="#4caf50"/>
+      <path d="M212 140 Q260 120 285 80 Q245 75 212 118 Z" fill="#4caf50"/>
+      <!-- Main taproot and lateral roots -->
+      <path d="M200 145 C196 205 208 265 198 355" stroke="#e6c79c" stroke-width="18" stroke-linecap="round" fill="none"/>
+      <path d="M198 185 Q140 205 92 232" stroke="#dcc092" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path d="M202 200 Q265 215 312 248" stroke="#dcc092" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path d="M200 245 Q138 265 104 306" stroke="#d5b37f" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M204 265 Q260 282 296 322" stroke="#d5b37f" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M142 206 Q128 232 126 254 M262 220 Q278 248 276 270 M155 268 Q152 296 146 318 M250 284 Q256 312 252 336" stroke="#edd4af" stroke-width="4" stroke-linecap="round" fill="none"/>
+    
+</svg>

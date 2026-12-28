@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffde7"/>
+      <stop offset="100%" stop-color="#dcedc8"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e472b"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="leafy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cddc39"/>
+      <stop offset="100%" stop-color="#8d6e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  
+      <rect x="0" y="290" width="400" height="110" fill="url(#soil)"/>
+      <path d="M200 295 C198 250 202 215 200 175" stroke="#558b2f" stroke-width="12" stroke-linecap="round" fill="none"/>
+      <!-- Cotyledons -->
+      <path d="M198 185 C140 165 92 140 84 102 C125 90 176 122 198 172 Z" fill="#66bb6a" stroke="#2e7d32" stroke-width="4"/>
+      <path d="M202 185 C260 165 308 140 316 102 C275 90 224 122 202 172 Z" fill="#66bb6a" stroke="#2e7d32" stroke-width="4"/>
+      <!-- Tiny true leaf -->
+      <path d="M200 172 C175 135 178 96 200 76 C222 96 225 135 200 172 Z" fill="#43a047" stroke="#1b5e20" stroke-width="3.5"/>
+      <ellipse cx="148" cy="296" rx="18" ry="8" fill="#52331b"/>
+      <ellipse cx="255" cy="304" rx="22" ry="9" fill="#52331b"/>
+      <ellipse cx="200" cy="294" rx="28" ry="8" fill="#472b15"/>
+    
+</svg>

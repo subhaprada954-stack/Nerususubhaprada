@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8e1"/>
+      <stop offset="100%" stop-color="#e6dec2"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e472b"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="80%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+    <linearGradient id="leafy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cddc39"/>
+      <stop offset="100%" stop-color="#8d6e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  
+      <rect x="0" y="310" width="400" height="90" fill="url(#soil)"/>
+      <!-- Healthy right side vs drooping yellow left side -->
+      <path d="M200 315 L200 115" stroke="#558b2f" stroke-width="14" stroke-linecap="round"/>
+      <!-- Split-stem browning hint -->
+      <path d="M198 295 L198 225" stroke="#5d2e14" stroke-width="5" stroke-linecap="round"/>
+      <!-- Healthy right branch -->
+      <path d="M204 195 Q255 165 292 140" stroke="#3b7a38" stroke-width="8" fill="none"/>
+      <path d="M275 148 C305 112 342 125 328 168 C312 184 282 174 275 148 Z" fill="#43a047" stroke="#1b5e20" stroke-width="3"/>
+      <path d="M210 140 Q255 102 278 88" stroke="#3b7a38" stroke-width="7" fill="none"/>
+      <path d="M262 96 C292 64 326 84 308 118 C294 128 270 120 262 96 Z" fill="#4caf50" stroke="#1b5e20" stroke-width="3"/>
+      <!-- Wilting drooping yellow left branches -->
+      <path d="M196 180 Q135 190 95 245" stroke="#9e9d24" stroke-width="8" fill="none"/>
+      <path d="M110 232 C85 268 72 292 106 300 C128 286 130 250 110 232 Z" fill="#d4e157" stroke="#827717" stroke-width="3"/>
+      <path d="M196 132 Q145 142 115 198" stroke="#9e9d24" stroke-width="7" fill="none"/>
+      <path d="M128 188 C100 220 96 248 128 250 C148 238 148 205 128 188 Z" fill="#cddc39" stroke="#827717" stroke-width="3"/>
+      <path d="M200 118 Q175 95 168 128" stroke="#827717" stroke-width="6" fill="none"/>
+      <ellipse cx="166" cy="140" rx="22" ry="14" transform="rotate(65 166 140)" fill="#f0c419" stroke="#9e7a00" stroke-width="3"/>
+    
+</svg>
